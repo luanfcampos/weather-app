@@ -3,6 +3,7 @@ import SearchBar from './components/SearchBar';
 import WeatherCard from './components/WeatherCard';
 import { fetchWeather } from './lib/weatherApi';
 import { searchCity } from './lib/geocoding';
+import LogoImage from './assets/logo.png'
 import './App.css';
 
 function App() {
@@ -51,9 +52,13 @@ function App() {
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 py-8 px-4">
       <div className="max-w-2xl mx-auto">
         <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold text-gray-800 mb-2">
-            Previsão do Tempo
-          </h1>
+          <div className='flex justify-center items-center gap-4 mb-5'>
+            <img src={LogoImage} alt="" className='h-14'/>
+            <h1 className="text-4xl font-bold text-gray-800">
+              Previsão do Tempo
+            </h1>
+          </div>
+          
           <p className="text-gray-600">
             Consulte a previsão do tempo para qualquer cidade
           </p>
